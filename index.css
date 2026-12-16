@@ -1,0 +1,8 @@
+ol {
+    width: 10%;
+    border: black 1px solid;
+}
+
+ol li:last-child {
+    background-color: rgb(236, 111, 111);
+}
